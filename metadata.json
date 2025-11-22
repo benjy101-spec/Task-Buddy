@@ -1,0 +1,7 @@
+{
+  "name": "TaskBuddy - On-Demand Cleaning",
+  "description": "On demand cleaning services, maids, and laundry help with real-time tracking and smart AI booking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
