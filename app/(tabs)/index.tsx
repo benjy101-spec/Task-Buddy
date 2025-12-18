@@ -68,59 +68,28 @@ export default function HomeScreen() {
         </View>
       </View>
 
-      {/* Services Section */}
-      <View style={styles.servicesSection}>
-        <Text style={styles.sectionTitle}>Our Services</Text>
-        <Text style={styles.sectionSubtitle}>Choose the service you need</Text>
-
-        <View style={styles.servicesGrid}>
-          <Link href="/(tabs)/maidservices" asChild>
-            <TouchableOpacity style={[styles.serviceCard, styles.maidCard]}>
-              <View style={styles.serviceIcon}>
-                <FontAwesome5 name="users" size={32} color="white" />
-              </View>
-              <View style={styles.serviceContent}>
-                <Text style={styles.serviceTitle}>Maid Services</Text>
-                <Text style={styles.serviceDescription}>Professional cleaning and household help</Text>
-              </View>
-              <Ionicons name="chevron-forward" size={24} color="white" />
-            </TouchableOpacity>
-          </Link>
-
+      {/* Floating Action Cards */}
+      <View style={styles.floatingCardsSection}>
+        <View style={styles.cardsGrid}>
           <Link href="/(tabs)/cleaningservices" asChild>
-            <TouchableOpacity style={[styles.serviceCard, styles.cleaningCard]}>
-              <View style={styles.serviceIcon}>
-                <MaterialCommunityIcons name="broom" size={32} color="white" />
+            <TouchableOpacity style={styles.floatingCard}>
+              <View style={styles.cardIcon}>
+                <MaterialCommunityIcons name="broom" size={32} color="#3b82f6" />
               </View>
-              <View style={styles.serviceContent}>
-                <Text style={styles.serviceTitle}>Cleaning Services</Text>
-                <Text style={styles.serviceDescription}>Deep cleaning for your home or office</Text>
-              </View>
-              <Ionicons name="chevron-forward" size={24} color="white" />
+              <Text style={styles.cardTitle}>Cleaning Services</Text>
+              <Text style={styles.cardDescription}>Apply for specialized cleaning services</Text>
             </TouchableOpacity>
           </Link>
 
-          <TouchableOpacity style={[styles.serviceCard, styles.comingSoonCard]}>
-            <View style={styles.serviceIcon}>
-              <MaterialCommunityIcons name="hammer-wrench" size={32} color="#64748b" />
-            </View>
-            <View style={styles.serviceContent}>
-              <Text style={styles.comingSoonTitle}>Handyman Services</Text>
-              <Text style={styles.comingSoonDescription}>Repairs and maintenance coming soon</Text>
-            </View>
-            <Ionicons name="time-outline" size={24} color="#64748b" />
-          </TouchableOpacity>
-
-          <TouchableOpacity style={[styles.serviceCard, styles.comingSoonCard]}>
-            <View style={styles.serviceIcon}>
-              <MaterialCommunityIcons name="car" size={32} color="#64748b" />
-            </View>
-            <View style={styles.serviceContent}>
-              <Text style={styles.comingSoonTitle}>Car Services</Text>
-              <Text style={styles.comingSoonDescription}>Vehicle maintenance and detailing</Text>
-            </View>
-            <Ionicons name="time-outline" size={24} color="#64748b" />
-          </TouchableOpacity>
+          <Link href="/(tabs)/maidservices" asChild>
+            <TouchableOpacity style={styles.floatingCard}>
+              <View style={styles.cardIcon}>
+                <FontAwesome5 name="users" size={32} color="#8b5cf6" />
+              </View>
+              <Text style={styles.cardTitle}>Hire a Maid</Text>
+              <Text style={styles.cardDescription}>Post requirements and find the perfect maid</Text>
+            </TouchableOpacity>
+          </Link>
         </View>
       </View>
 
@@ -308,6 +277,50 @@ const styles = StyleSheet.create({
   comingSoonDescription: {
     fontSize: 14,
     color: '#64748b',
+  },
+  // Floating Cards Section
+  floatingCardsSection: {
+    padding: 20,
+  },
+  cardsGrid: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    justifyContent: 'space-between',
+    gap: 12,
+  },
+  floatingCard: {
+    backgroundColor: 'white',
+    padding: 20,
+    borderRadius: 16,
+    alignItems: 'center',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 8,
+    elevation: 4,
+    width: (Dimensions.get('window').width - 56) / 2, // Two cards per row with padding
+  },
+  cardIcon: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 16,
+    backgroundColor: '#f3f4f6',
+  },
+  cardTitle: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#1e293b',
+    textAlign: 'center',
+    marginBottom: 8,
+  },
+  cardDescription: {
+    fontSize: 14,
+    color: '#64748b',
+    textAlign: 'center',
+    lineHeight: 20,
   },
   // Features Section
   featuresSection: {

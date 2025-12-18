@@ -76,7 +76,7 @@ export default function MaidServices() {
             <FontAwesome5 name="check" size={32} color="white" />
           </View>
           <ThemedText type="title" style={styles.successTitle}>Application Submitted!</ThemedText>
-          <Text style={styles.successText}>We'll contact you soon to discuss maid service opportunities.</Text>
+          <Text style={styles.successText}>We&apos;ll contact you soon to discuss maid service opportunities.</Text>
           <Link href="/(tabs)" asChild>
             <TouchableOpacity style={styles.backButton}>
               <Text style={styles.backButtonText}>Back to Home</Text>
@@ -185,7 +185,7 @@ export default function MaidServices() {
 
         {hasChildren && (
           <View style={styles.formGroup}>
-            <Text style={styles.label}>Children's Age (years) *</Text>
+            <Text style={styles.label}>Children&apos;s Age (years) *</Text>
             <TextInput
               style={styles.input}
               placeholder="Enter age"

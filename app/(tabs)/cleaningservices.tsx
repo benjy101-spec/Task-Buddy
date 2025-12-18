@@ -136,7 +136,7 @@ export default function CleaningServices() {
             <FontAwesome5 name="check" size={32} color="white" />
           </View>
           <ThemedText type="title" style={styles.successTitle}>Application Submitted!</ThemedText>
-          <Text style={styles.successText}>We'll contact you soon to schedule your cleaning services.</Text>
+          <Text style={styles.successText}>We&apos;ll contact you soon to schedule your cleaning services.</Text>
           <Link href="/(tabs)" asChild>
             <TouchableOpacity style={styles.backButton}>
               <Text style={styles.backButtonText}>Back to Home</Text>
